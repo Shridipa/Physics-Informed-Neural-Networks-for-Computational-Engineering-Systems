@@ -1,0 +1,12 @@
+{
+    "experiment_name": "heat_equation_base",
+    "alpha": 0.1,
+    "L": 1.0,
+    "T": 1.0,
+    "N_u": 100,
+    "N_f": 5000,
+    "hidden_dim": 40,
+    "num_layers": 4,
+    "learning_rate": 0.001,
+    "epochs": 2000
+}
